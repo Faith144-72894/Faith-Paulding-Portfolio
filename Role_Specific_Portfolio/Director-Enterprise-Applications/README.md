@@ -1,6 +1,6 @@
 # Enterprise Integration Hub
 
-**Target role:** Director of Enterprise Applications
+**Target role:** Senior AI Technical Program Manager — enterprise application integration and service automation
 
 **Status:** Implementation plan — vendor configuration, original screenshots and integration tests are pending publication.
 
@@ -9,6 +9,13 @@ A fictional enterprise requires a governed solution supporting application inven
 
 ## Proposed technology stack
 Dataverse, Power Apps, Salesforce, ServiceNow, MuleSoft, Workato, SAP BTP, SAP UI5.
+
+### Featured AI-enabled platform extensions (planned)
+
+- [ServiceNow Now Assist for ITSM](labs/servicenow/README.md): incident summarization, human review, service management and evaluation gates.
+- [Salesforce Agentforce](labs/salesforce/README.md): CRM service agent, approved knowledge grounding, human escalation and evaluation gates.
+
+Both tracks use synthetic records and are proposed sandbox projects; vendor AI integration, licensing, deployment and measured results remain unverified. Cross-platform design targets include record mapping, least-privilege identity, API integration, exception handling, data governance and operational handoff.
 
 ## Role-specific responsibilities
 - Application inventory
