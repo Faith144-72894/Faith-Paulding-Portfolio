@@ -41,6 +41,8 @@ The [AI Delivery Command Center](Role_Specific_Portfolio/AI-Technical-Program-Ma
 - **Enterprise engineering and analytics:** Power Platform, Power Apps, Power Automate, SharePoint, Power BI, Tableau, SQL, Python, ETL, relational modeling, data quality and enterprise workflow design.
 - **AI and cloud:** earned AI/cloud credentials and ongoing doctoral study; independent reference labs in AI evaluation gates, retrieval, governance and adoption. Actual model integration, cloud deployment and production operations remain separate validation milestones.
 
+- **Enterprise platforms:** ServiceNow evaluation and platform selection; Salesforce administration training. The [Enterprise Integration Hub](Role_Specific_Portfolio/Director-Enterprise-Applications/README.md) includes proposed [ServiceNow Now Assist](Role_Specific_Portfolio/Director-Enterprise-Applications/labs/servicenow/README.md) and [Salesforce Agentforce](Role_Specific_Portfolio/Director-Enterprise-Applications/labs/salesforce/README.md) AI service-workflow labs. These are planned sandbox implementations, not production deployment claims.
+
 ## Earned credentials & education
 
 | Focus area | Credentials |
@@ -57,7 +59,7 @@ The [AI Delivery Command Center](Role_Specific_Portfolio/AI-Technical-Program-Ma
 
 The following work complements the AI TPM portfolio and remains accessible:
 
-- [Enterprise Integration Hub](Role_Specific_Portfolio/Director-Enterprise-Applications/flagship/README.md) — workflow and integration delivery.
+- [Enterprise Integration Hub](Role_Specific_Portfolio/Director-Enterprise-Applications/README.md) — workflow and integration delivery, with planned ServiceNow and Salesforce AI labs.
 - [Strategic Technology Portfolio](Role_Specific_Portfolio/Director-Technology-Programs/flagship/README.md) — investment and delivery performance.
 - [All eight implementation labs](Role_Specific_Portfolio/README.md), [software walkthroughs](Role_Specific_Portfolio/CLICK-BY-CLICK.md), [executive leadership packages](Role_Specific_Portfolio/LEADERSHIP-PACKAGES.md), [simulation library](Role_Specific_Portfolio/SIMULATIONS.md), [instructional visuals](Role_Specific_Portfolio/VISUAL-LIBRARY.md), and [implementation curriculum](Role_Specific_Portfolio/IMPLEMENTATION-CURRICULUM.md).
 
