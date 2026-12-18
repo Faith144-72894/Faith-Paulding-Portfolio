@@ -1,6 +1,6 @@
 # Professional Credentials & Certifications
 
-This section provides a consolidated view of the professional credentials, current federal suitability position, and targeted continuing education that support my work across technical program leadership, data and analytics, automation, cybersecurity, enterprise transformation, and strategic execution.
+This section provides a consolidated view of the professional credentials, current federal suitability position, and targeted continuing education that support my work across Senior AI Technical Program Management, cloud and AI architecture, technical delivery, data governance, cybersecurity and enterprise transformation.
 
 The credentials are presented as supporting evidence of capability—not as a substitute for applied experience. Across the broader portfolio, these areas are translated into working data models, formulas, code, architecture, controls, automation, analytics, and implementation scenarios.
 
@@ -12,11 +12,24 @@ The credentials are presented as supporting evidence of capability—not as a su
 
 > Public Trust is presented here as my current federal suitability/trust position and is not represented as a national-security security clearance.
 
-## Professional Certification
+## Earned professional certifications
 
-| Credential | Issuing Organization | Issued | Valid Through | Capability Supported |
-|---|---|---|---|---|
-| Certified ScrumMaster (CSM) | Scrum Alliance, Inc. | March 17, 2026 | March 17, 2028 | Agile delivery, facilitation, backlog execution, cross-functional delivery and continuous improvement |
+| Credential | Issuing organization | Capability supported |
+|---|---|---|
+| Project Management Professional (PMP) | PMI | Program planning, delivery, risk, schedule and stakeholder management |
+| Certified ScrumMaster (CSM) | Scrum Alliance | Agile delivery and facilitation (issued March 17, 2026; valid through March 17, 2028 per existing record) |
+| Microsoft Certified: Power Platform Solution Architect Expert (PL-600) | Microsoft | Enterprise solution architecture, automation and integration |
+| IBM AI Architect credential | IBM | AI architecture and solution design knowledge |
+| Generative AI Leader | Google Cloud | AI strategy, adoption and responsible business applications |
+| Cloud Digital Leader | Google Cloud | Cloud fundamentals and digital transformation |
+| Associate Cloud Engineer | Google Cloud | Cloud implementation and operations knowledge |
+| Professional Cloud Architect | Google Cloud | Solution architecture, security and scalability knowledge |
+| Associate Data Practitioner | Google Cloud | Data management and analytics knowledge |
+| AWS Certified AI Practitioner | Amazon Web Services | AI/ML foundations and responsible AI |
+| AWS Certified Generative AI Developer – Professional | Amazon Web Services | Generative AI development and implementation knowledge |
+| Tableau Creator | Tableau | Data visualization and business intelligence |
+
+Newly added credentials are listed as earned based on my confirmation; dates and credential IDs are omitted where not recorded. Certifications represent knowledge and assessment, not a claim of production experience in every technology.
 
 ## Data, Analytics & Business Intelligence
 
@@ -61,21 +74,18 @@ The credentials are presented as supporting evidence of capability—not as a su
 |---|---|---|---|
 | Inbound Marketing Certified | HubSpot Academy | November 25, 2024 – December 25, 2026 | Customer engagement, content strategy, lead nurturing and customer-centered communication |
 
-## How These Credentials Translate Into My Target Roles
+## How these credentials support Senior AI Technical Program Management
 
-| Credential Area | Role Relevance |
+| Capability | Program application |
 |---|---|
-| Public Trust | Federal contractor roles • Government technology delivery • Federal program support • Public-sector modernization environments where Public Trust suitability is applicable |
-| Scrum / Agile | Senior Technical Program Manager • Technology Delivery Lead • AI Transformation Program Manager • Cloud Transformation Program Manager |
-| Power BI / Analytics | BI & Decision Intelligence Lead • Data & AI Lead • Financial / Program Analytics • Data Transformation Lead |
-| RPA / Automation | Power Platform Solution Architect • Automation Lead • Digital Transformation Lead • Business Systems Modernization |
-| Change Management | Transformation Manager • Customer Solutions Manager • Program Manager • Technology Adoption / Implementation Leadership |
-| Strategy | Technical Program Leadership • Solutions Architecture • Transformation Leadership • Program Performance / Decision Support |
-| Cybersecurity / Networking / Linux | Solutions Architecture • Technology Delivery • Cybersecurity-aware Governance • Enterprise Platform Modernization |
-| Customer / Marketing | Customer Solutions Manager • Client Solutions • Adoption Leadership • Stakeholder Engagement |
+| PMP / CSM | Roadmap execution, Agile delivery, risk and dependency management |
+| AI / multi-cloud certification | Technical judgment, architecture review, evaluation and deployment planning |
+| Data / BI | Metrics design, adoption measurement, executive visibility and data-quality governance |
+| Automation / solution architecture | Workflow modernization, integration, process design and technical tradeoffs |
+| Cybersecurity / strategy / change | Responsible deployment, operational readiness, stakeholder alignment and adoption |
 
 ## Portfolio Connection
 
-The value of these credentials is demonstrated throughout this repository through applied examples. The role cases show how I translate training and experience into solution architecture, delivery plans, data structures, calculations, workflow logic, automation, controls, executive analytics, governance, and measurable operating outcomes.
+The value of these credentials is demonstrated throughout this repository through applied examples. The role cases show how I translate training and experience into solution architecture, delivery plans, data structures, calculations, workflow logic, automation, controls, executive analytics, governance, and proposed measurement frameworks and synthetic project outcomes; real-world operating outcomes are not implied.
 
 Supporting certificate images and credential verification can be provided where appropriate.
