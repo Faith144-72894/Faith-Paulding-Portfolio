@@ -2,6 +2,24 @@
 
 Status: proposed procedure, not executed or verified against current vendor UI. Use synthetic data and authorized sandbox only. Review pricing, permissions and version-specific documentation first.
 
+## AI TPM extension: ServiceNow Now Assist for ITSM (planned)
+
+**Scenario:** A fictional IT service desk needs faster incident triage and consistent handoff notes without bypassing service owners or approval controls.
+
+**Proposed implementation scope:** synthetic incident records; scoped workflows, access roles and approval; Now Assist for ITSM incident summarization and resolution-note assistance; service owner review with exception escalation. Verify sandbox product entitlements and current vendor documentation before configuration.
+
+| Program milestone | Acceptance evidence |
+|---|---|
+| Define incident types and owners | Approved synthetic record schema, triage requirements and access matrix |
+| Configure AI-assisted workflow | Versioned configuration and documented human approval points |
+| Evaluate summaries and suggestions | Compare generated output with labeled source records; test omissions, invented details and unauthorized access |
+| Review readiness | Record quality, critical failures, escalation outcomes, operating risks and rollback |
+| Pilot and measure | Baseline time to triage, handoff accuracy, resolution time, adoption and cost per incident |
+
+Proposed acceptance gates: zero critical confidentiality or access-control failures, no invented critical incident facts, appropriate escalation, and an approved quality threshold. No results have been measured. This is a planned sandbox lab, not a deployed Now Assist solution.
+
+Vendor reference: [ServiceNow — Use generative AI skills for ITSM](https://www.servicenow.com/docs/r/it-service-management/now-assist-for-it-service-management-itsm/using-now-assist-for-itsm.html).
+
 ## 01. Open personal developer instance
 
 ![Original instructional step card](screens/01.svg)
